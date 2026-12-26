@@ -1,0 +1,5 @@
+{
+  "name": "@grid-edge/shared",
+  "private": true,
+  "type": "module"
+}

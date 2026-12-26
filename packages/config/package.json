@@ -1,0 +1,5 @@
+{
+  "name": "@grid-edge/config",
+  "private": true,
+  "type": "module"
+}

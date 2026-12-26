@@ -1,0 +1,5 @@
+{
+  "name": "@grid-edge/ingestion",
+  "private": true,
+  "type": "module"
+}
